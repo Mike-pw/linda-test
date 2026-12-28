@@ -1,5 +1,12 @@
 {
-  "name": "My new site",
-  "setup": true,
-  "nav": [{ "label": "Home", "href": "/" }]
+  "name": "Linda Noel Photography",
+  "setup": false,
+  "nav": [
+    { "label": "Home", "href": "/" },
+    { "label": "About", "href": "/about/" },
+    { "label": "Maternity & Newborn", "href": "/maternity-newborn/" },
+    { "label": "Family & Couples", "href": "/family-couples/" },
+    { "label": "Wedding & Engagement", "href": "/wedding-engagement/" }
+  ],
+  "footer": "Photographer based in Manitoba, Canada. Capturing moments and memories in the Westman Region."
 }

@@ -1,10 +1,46 @@
 ---
-title: Your site is live
-description: A new Carapace site, already on the internet. Tell Claude what it is for and it builds your pages.
+title: Linda Noel Photography
+description: Photographer based in Manitoba, Canada. Capturing moments and memories in the Westman Region.
 ---
 
-# Your site is live
+{% media
+   src="./photos/home/hero.jpg"
+   alt="A newborn baby asleep on a tiny wooden bed, tucked under a green knit blanket on a white fur rug" /%}
 
-This is a placeholder page. Your site is already on the internet, and every change you approve goes live automatically.
+# Photography is Poetry
 
-The next step is to tell Claude what your site is for. It will ask a few questions and build your pages.
+{% section tone="accent" %}
+## Hi, I am so glad you're here!
+
+> "Photography is a way of feeling, of touching, of loving. What you have caught on film is captured forever... it remembers little things long after you have forgotten everything."
+> 
+> —Aaron Sussman
+{% /section %}
+
+## Sessions
+
+{% grid columns=3 %}
+{% card href="/maternity-newborn/" %}
+{% media
+   src="./photos/maternity/01.jpg"
+   alt="A newborn wrapped in green, asleep in a tiny bed framed by a wreath of greenery" /%}
+
+### Maternity & Newborn
+{% /card %}
+
+{% card href="/family-couples/" %}
+{% media
+   src="./photos/family/03.jpg"
+   alt="A couple embracing in warm golden evening light" /%}
+
+### Family & Couples
+{% /card %}
+
+{% card href="/wedding-engagement/" %}
+{% media
+   src="./photos/wedding/07.jpg"
+   alt="A bride and groom with their wedding party in a forest clearing" /%}
+
+### Wedding & Engagement
+{% /card %}
+{% /grid %}
